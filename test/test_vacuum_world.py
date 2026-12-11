@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 from copy import deepcopy
 
 from src.agents import reflex_vacuum_agent

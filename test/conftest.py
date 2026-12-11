@@ -1,5 +1,3 @@
-#!/usr/bin/env python
-
 from pytest import fixture
 
 from src.data_structures import Node, Problem

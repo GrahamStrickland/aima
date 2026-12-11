@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-
-
 class Actuator:
     def __init__(self, name: str, value: str):
         self.name = name

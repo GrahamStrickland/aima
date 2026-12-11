@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Depth-Limited-Search algorithm."""
 
 from queue import LifoQueue

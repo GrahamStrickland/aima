@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Uniform-Cost-Search algorithm."""
 
 from ..data_structures import Node, Problem

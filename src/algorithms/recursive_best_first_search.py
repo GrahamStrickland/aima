@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Recursive-Best-First-Search algorithm."""
 
 from sys import maxsize

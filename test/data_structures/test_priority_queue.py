@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Unit tests for priority queue data structure."""
 
 from src.data_structures import Node, PriorityQueue

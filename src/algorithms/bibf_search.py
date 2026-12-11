@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """BiBf-Search algorithm."""
 
 from enum import Enum

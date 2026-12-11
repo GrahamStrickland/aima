@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Best-First-Search algorithm."""
 
 from typing import Callable

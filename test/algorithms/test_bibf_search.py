@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Unit tests for BiBF-Search algorithm."""
 
 from src.algorithms import bibf_search

@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Iterative-Deepening-Search algorithm."""
 
 from sys import maxsize

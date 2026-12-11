@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Data structure for problems in search spaces."""
 
 from typing import Callable

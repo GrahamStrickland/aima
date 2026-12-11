@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 from ..data_structures import Actuator, Sensor
 
 

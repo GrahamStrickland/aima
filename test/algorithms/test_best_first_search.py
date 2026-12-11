@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Unit tests for Best-First-Search algorithm."""
 
 from src.algorithms import best_first_search, expand

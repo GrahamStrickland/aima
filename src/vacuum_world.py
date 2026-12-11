@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 from .agents import reflex_vacuum_agent
 from .data_structures import Environment, Sensor
 

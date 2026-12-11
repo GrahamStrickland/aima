@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Breadth-First-Search algorithm."""
 
 from queue import Queue

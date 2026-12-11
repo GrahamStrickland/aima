@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 from random import randint
 
 from ..data_structures import Actuator, Environment, Sensor

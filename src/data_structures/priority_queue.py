@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Overloaded child class of PriorityQueue using evaluation function."""
 
 from collections import deque

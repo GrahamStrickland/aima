@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Expand helper function for search algorithms."""
 
 from typing import Generator
