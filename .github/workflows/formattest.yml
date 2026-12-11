@@ -1,0 +1,44 @@
+name: Format and test AIMA
+
+on:
+  push:
+    branches: 
+      - "main"
+
+jobs:
+  ruff:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v7
+      - name: Install the latest version of uv
+        uses: astral-sh/setup-uv@v10
+        with:
+          version: "latest"
+          enable-cache: true
+      - name: Install dependencies
+        run: |
+          uv sync --dev
+      - name: Format & fix
+        uses: astral-sh/ruff-action@v4 
+        with:
+          args: "format"
+      - name: Format & fix
+        uses: astral-sh/ruff-action@v4 
+        with:
+          args: "check --fix"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v7
+      - name: Install the latest version of uv
+        uses: astral-sh/setup-uv@v10
+        with:
+          version: "latest"
+          enable-cache: true
+      - name: Install dependencies
+        run: |
+          uv sync --dev
+      - name: Test with pytest
+        run: uv run --frozen pytest
