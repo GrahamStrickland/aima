@@ -13,8 +13,7 @@ addopts = ["--import-mode=importlib"]
 
 [dependency-groups]
 dev = [
-    "basedpyright>=1.31.6",
-    "isort>=6.1.0",
     "pytest>=8.3.4",
     "ruff>=0.14.0",
+    "ty>=1.4.0",
 ]
