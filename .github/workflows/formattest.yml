@@ -19,12 +19,12 @@ jobs:
       - name: Install dependencies
         run: |
           uv sync --dev
-      - name: Format & fix
-        uses: astral-sh/ruff-action@v4 
+      - name: Format
+        uses: astral-sh/ruff-action@v4.1.0
         with:
           args: "format"
-      - name: Format & fix
-        uses: astral-sh/ruff-action@v4 
+      - name: Check & fix
+        uses: astral-sh/ruff-action@v4.1.0
         with:
           args: "check --fix"
   test:
